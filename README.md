@@ -93,13 +93,9 @@ Ces maquettes sont des repères visuels. De légères différences de police, de
 
 ### Précisions sur les styles et les dispositions
 
-- **Largeur :** la page occupe l'espace disponible jusqu'à une largeur maximale de 800 px et est centrée. Le fond extérieur peut être blanc ou gris très clair.
-- **Texte :** utilise Verdana ou une police sans empattement. Le texte courant et les liens du menu sont de 16 px. Le titre principal est gras et bleu foncé ; les titres de sections sont gras et mesurent environ 24 px. Les titres des services sont gras et mesurent environ 19 px.
-- **En-tête :** les éléments sont alignés verticalement ; sépare le nom et le menu avec Flexbox. Le nom est en gras et les liens sont blancs et non soulignés.
-- **Présentation :** l'illustration de 200 px de large est à gauche et le texte à droite, avec 20 px d'écart ; conserve les proportions de l'image.
-- **Services :** les trois blocs sont de largeur similaire, alignés sur une ligne et séparés de 20 px. Prévois 15 px de marge intérieure par bloc et un fond bleu pâle.
-- **Horaires :** utilise les couleurs, bordures et marges du tableau de mise en forme ci-dessus ; les trois colonnes restent lisibles et les données sont alignées à gauche.
-- **Pied de page :** place une bordure bleue au-dessus du texte centré ; le lien externe est identifiable.
+![Maquette ordinateur annotée : dimensions, couleurs, dispositions et styles](maquettes/styles-annotes.svg)
+
+[Ouvrir la maquette annotée en grand](maquettes/styles-annotes.svg)
 
 ## Autoévaluation
 
