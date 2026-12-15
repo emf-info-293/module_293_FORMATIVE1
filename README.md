@@ -6,7 +6,7 @@ La Médiathèque du Parc souhaite présenter ses services et ses horaires. Ta mi
 
 **Durée indicative :** 90 minutes.  
 **Technologies :** HTML5 et CSS3.  
-**Affichage évalué :** ordinateur. Aucune media query ni version mobile n'est demandée.
+**Affichage évalué :** ordinateur.
 
 ## Travail demandé
 
