@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="titre">
+  <title id="titre">Trois livres sur une étagère</title>
+  <rect width="400" height="260" rx="18" fill="#e8f2f5"/>
+  <rect x="55" y="216" width="290" height="12" rx="4" fill="#274b59"/>
+  <rect x="85" y="65" width="58" height="151" rx="5" fill="#28758c"/>
+  <rect x="150" y="45" width="63" height="171" rx="5" fill="#e3a84e"/>
+  <path d="M220 73 L277 60 L310 202 L253 215 Z" fill="#c76758"/>
+  <path d="M96 84 H132 M96 99 H132 M161 65 H202 M161 80 H202 M237 91 L270 83" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="181" cy="172" r="14" fill="none" stroke="#fff" stroke-width="4"/>
+</svg>
