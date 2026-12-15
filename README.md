@@ -103,3 +103,28 @@ Voici les valeurs à respecter :
 - [ ] L'image s'affiche et possède un texte alternatif.
 - [ ] Le lien externe fonctionne et s'ouvre dans un nouvel onglet.
 - [ ] J'ai enregistré et déposé tous mes fichiers dans le dépôt GitHub.
+
+
+## Exemples de résultat attendu
+
+Ces maquettes sont des repères visuels. De légères différences de police, de retour à la ligne et d'espacement sont acceptées. Le contenu de la page est évalué sur ordinateur ; la vue mobile est un exemple complémentaire d'adaptation, sans exigence de reproduction au pixel près.
+
+### Sur ordinateur
+
+![Maquette du résultat attendu sur ordinateur : en-tête, présentation, trois services et tableau des horaires](maquettes/resultat-ordinateur.svg)
+
+### Sur mobile
+
+![Maquette du résultat possible sur un écran mobile : éléments réorganisés en colonne](maquettes/resultat-mobile.svg)
+
+### Précisions sur les styles et les dispositions
+
+- **Largeur :** la page occupe l'espace disponible jusqu'à une largeur maximale de 800 px et est centrée. Le fond extérieur peut être blanc ou gris très clair.
+- **Texte :** utilise Verdana ou une police sans empattement. Le texte courant et les liens du menu sont de 16 px. Le titre principal est gras et bleu foncé ; les titres de sections sont gras et mesurent environ 24 px. Les titres des services sont gras et mesurent environ 19 px.
+- **En-tête :** les éléments sont alignés verticalement ; sépare le nom et le menu avec Flexbox. Le nom est en gras et les liens sont blancs et non soulignés.
+- **Présentation :** l'illustration de 200 px de large est à gauche et le texte à droite, avec 20 px d'écart ; conserve les proportions de l'image.
+- **Services :** les trois blocs sont de largeur similaire, alignés sur une ligne et séparés de 20 px. Prévois 15 px de marge intérieure par bloc et un fond bleu pâle.
+- **Horaires :** utilise les couleurs, bordures et marges du tableau de mise en forme ci-dessus ; les trois colonnes restent lisibles et les données sont alignées à gauche.
+- **Pied de page :** place une bordure bleue au-dessus du texte centré ; le lien externe est identifiable.
+
+**Petit écran, sans media query :** laisse les éléments Flexbox passer à la ligne lorsque la place manque, par exemple avec `flex-wrap: wrap`, des largeurs souples et `max-width: 100%` pour l'image. Le menu peut alors passer sous le nom, la présentation s'empiler et les services passer les uns sous les autres. Le tableau doit rester lisible ; un défilement horizontal local est acceptable sur un écran très étroit. Ajoute la balise viewport à la page. N'utilise pas de `@media` pour cet exercice.
